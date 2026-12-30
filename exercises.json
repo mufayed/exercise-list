@@ -1,0 +1,7651 @@
+[
+ {
+  "id": "barbell-back-squat",
+  "name": "Barbell back squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-back-squat"
+ },
+ {
+  "id": "barbell-bench-press",
+  "name": "Barbell bench press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-bench-press"
+ },
+ {
+  "id": "pull-up",
+  "name": "Pull up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Biceps",
+   "Upper back",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/pull-up"
+ },
+ {
+  "id": "kettlebell-strict-press",
+  "name": "Kettlebell strict press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Triceps",
+   "Side delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/kettlebell-strict-press"
+ },
+ {
+  "id": "dumbbell-hammer-curl",
+  "name": "Dumbbell hammer curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-hammer-curl"
+ },
+ {
+  "id": "hanging-leg-raise",
+  "name": "Hanging leg raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Hip flexors",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/hanging-leg-raise"
+ },
+ {
+  "id": "battle-ropes",
+  "name": "Battle ropes",
+  "group": "Cardio",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Shoulders",
+   "Forearms",
+   "Abs",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/battle-ropes"
+ },
+ {
+  "id": "worlds-greatest-stretch",
+  "name": "World's greatest stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Inner thighs",
+   "Hamstrings",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/worlds-greatest-stretch"
+ },
+ {
+  "id": "kettlebell-swing",
+  "name": "Kettlebell swing",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/kettlebell-swing"
+ },
+ {
+  "id": "standing-cable-fly",
+  "name": "Standing cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-fly"
+ },
+ {
+  "id": "bent-over-barbell-row",
+  "name": "Bent over barbell row",
+  "group": "Back",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/bent-over-barbell-row"
+ },
+ {
+  "id": "band-pull-apart",
+  "name": "Band pull apart",
+  "group": "Shoulders",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-pull-apart"
+ },
+ {
+  "id": "barbell-curl",
+  "name": "Barbell curl",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-curl"
+ },
+ {
+  "id": "dead-bug",
+  "name": "Dead bug",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/dead-bug"
+ },
+ {
+  "id": "sled-push",
+  "name": "Sled push",
+  "group": "Cardio",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/sled-push"
+ },
+ {
+  "id": "downward-dog",
+  "name": "Plank to downward dog",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/downward-dog"
+ },
+ {
+  "id": "box-jump",
+  "name": "Box jump",
+  "group": "Legs",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/box-jump"
+ },
+ {
+  "id": "chest-dip",
+  "name": "Chest dip",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/chest-dip"
+ },
+ {
+  "id": "standing-cable-lat-pulldown",
+  "name": "Standing cable lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-lat-pulldown"
+ },
+ {
+  "id": "cable-face-pull",
+  "name": "Cable face pull",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back",
+   "Rotator cuff"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-face-pull"
+ },
+ {
+  "id": "cable-curl",
+  "name": "Cable curl",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-curl"
+ },
+ {
+  "id": "medicine-ball-russian-twist",
+  "name": "Medicine ball Russian twist",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/medicine-ball-russian-twist"
+ },
+ {
+  "id": "burpee",
+  "name": "Burpee",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Shoulders",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/burpee"
+ },
+ {
+  "id": "barbell-deadlift",
+  "name": "Barbell deadlift",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-deadlift"
+ },
+ {
+  "id": "incline-dumbbell-press",
+  "name": "Incline dumbbell press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Upper chest",
+   "Front delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-dumbbell-press"
+ },
+ {
+  "id": "seated-cable-row",
+  "name": "Seated cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-cable-row"
+ },
+ {
+  "id": "seated-arnold-press",
+  "name": "Seated Arnold press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-arnold-press"
+ },
+ {
+  "id": "cable-triceps-pushdown",
+  "name": "Cable triceps pushdown",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-triceps-pushdown"
+ },
+ {
+  "id": "side-plank",
+  "name": "Side plank",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Shoulders",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/side-plank"
+ },
+ {
+  "id": "barbell-hip-thrust",
+  "name": "Barbell hip thrust",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-hip-thrust"
+ },
+ {
+  "id": "pec-deck-fly",
+  "name": "Pec deck fly",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/pec-deck-fly"
+ },
+ {
+  "id": "chest-supported-dumbbell-row",
+  "name": "Chest supported dumbbell row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Upper back",
+   "Lats",
+   "Biceps",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/chest-supported-dumbbell-row"
+ },
+ {
+  "id": "seated-dumbbell-shoulder-press",
+  "name": "Seated dumbbell shoulder press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-dumbbell-shoulder-press"
+ },
+ {
+  "id": "kneeling-diamond-push-up",
+  "name": "Kneeling diamond push up",
+  "group": "Arms",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-diamond-push-up"
+ },
+ {
+  "id": "kneeling-ab-wheel-rollout",
+  "name": "Kneeling ab wheel rollout",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Lats",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-ab-wheel-rollout"
+ },
+ {
+  "id": "mountain-climbers",
+  "name": "Mountain climbers",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Hip flexors",
+   "Shoulders",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/mountain-climbers"
+ },
+ {
+  "id": "barbell-romanian-deadlift",
+  "name": "Barbell Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-romanian-deadlift"
+ },
+ {
+  "id": "push-up",
+  "name": "Push up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/push-up"
+ },
+ {
+  "id": "inverted-row",
+  "name": "Inverted row",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Upper back",
+   "Lats",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/inverted-row"
+ },
+ {
+  "id": "lying-dumbbell-triceps-extension",
+  "name": "Lying dumbbell triceps extension",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/lying-dumbbell-triceps-extension"
+ },
+ {
+  "id": "bulgarian-split-squat",
+  "name": "Bulgarian split squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/bulgarian-split-squat"
+ },
+ {
+  "id": "dumbbell-goblet-squat",
+  "name": "Dumbbell goblet squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-goblet-squat"
+ },
+ {
+  "id": "leg-extension",
+  "name": "Leg extension",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Middle quads",
+   "Inner quads",
+   "Outer quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/leg-extension"
+ },
+ {
+  "id": "seated-leg-press",
+  "name": "Seated leg press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-leg-press"
+ },
+ {
+  "id": "walking-lunge",
+  "name": "Walking lunge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/walking-lunge"
+ },
+ {
+  "id": "barbell-clean-and-jerk",
+  "name": "Barbell clean and jerk",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Shoulders",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-clean-and-jerk"
+ },
+ {
+  "id": "barbell-snatch",
+  "name": "Barbell snatch",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Traps",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-snatch"
+ },
+ {
+  "id": "dumbbell-lateral-raise",
+  "name": "Dumbbell lateral raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-lateral-raise"
+ },
+ {
+  "id": "dumbbell-forward-lunge",
+  "name": "Dumbbell forward lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-forward-lunge"
+ },
+ {
+  "id": "close-grip-bench-press",
+  "name": "Close grip bench press",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/close-grip-bench-press"
+ },
+ {
+  "id": "plank",
+  "name": "Plank",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/plank"
+ },
+ {
+  "id": "dumbbell-romanian-deadlift",
+  "name": "Dumbbell Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-romanian-deadlift"
+ },
+ {
+  "id": "seated-dumbbell-lateral-raise",
+  "name": "Seated dumbbell lateral raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-dumbbell-lateral-raise"
+ },
+ {
+  "id": "rack-supported-dumbbell-row",
+  "name": "Rack supported dumbbell row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/rack-supported-dumbbell-row"
+ },
+ {
+  "id": "bird-dog",
+  "name": "Bird dog",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Glutes",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/bird-dog"
+ },
+ {
+  "id": "bent-over-dumbbell-rear-delt-raise",
+  "name": "Bent over dumbbell rear delt raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Rear delts",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/bent-over-dumbbell-rear-delt-raise"
+ },
+ {
+  "id": "machine-standing-calf-raise",
+  "name": "Machine standing calf raise",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-standing-calf-raise"
+ },
+ {
+  "id": "reverse-crunch",
+  "name": "Reverse crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/reverse-crunch"
+ },
+ {
+  "id": "close-grip-incline-bench-press",
+  "name": "Close grip incline bench press",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps",
+   "Upper chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/close-grip-incline-bench-press"
+ },
+ {
+  "id": "wall-lat-stretch",
+  "name": "Wall lat stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Shoulders",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/wall-lat-stretch"
+ },
+ {
+  "id": "cross-body-shoulder-stretch",
+  "name": "Cross body shoulder stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Shoulders",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/cross-body-shoulder-stretch"
+ },
+ {
+  "id": "rope-triceps-pushdown",
+  "name": "Rope triceps pushdown",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/rope-triceps-pushdown"
+ },
+ {
+  "id": "seated-leg-curl",
+  "name": "Seated leg curl",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-leg-curl"
+ },
+ {
+  "id": "open-book-stretch",
+  "name": "Open book stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Chest",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/open-book-stretch"
+ },
+ {
+  "id": "standing-barbell-calf-raise",
+  "name": "Standing barbell calf raise",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-barbell-calf-raise"
+ },
+ {
+  "id": "seated-hip-abduction-machine",
+  "name": "Seated hip abduction machine",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-hip-abduction-machine"
+ },
+ {
+  "id": "incline-dumbbell-curl",
+  "name": "Incline dumbbell curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-dumbbell-curl"
+ },
+ {
+  "id": "dumbbell-hip-thrust",
+  "name": "Dumbbell hip thrust",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-hip-thrust"
+ },
+ {
+  "id": "machine-hip-thrust",
+  "name": "Machine hip thrust",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-hip-thrust"
+ },
+ {
+  "id": "crunch",
+  "name": "Crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/crunch"
+ },
+ {
+  "id": "incline-treadmill-walk",
+  "name": "Incline treadmill walk",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Calves",
+   "Hamstrings",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-treadmill-walk"
+ },
+ {
+  "id": "cable-lateral-raise",
+  "name": "Cable lateral raise",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-lateral-raise"
+ },
+ {
+  "id": "dumbbell-fly",
+  "name": "Dumbbell fly",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-fly"
+ },
+ {
+  "id": "thread-the-needle",
+  "name": "Thread the needle",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Upper back",
+   "Middle back",
+   "Rear delts",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/thread-the-needle"
+ },
+ {
+  "id": "neutral-grip-lat-pulldown",
+  "name": "Neutral grip lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/neutral-grip-lat-pulldown"
+ },
+ {
+  "id": "dumbbell-bench-press",
+  "name": "Dumbbell bench press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-bench-press"
+ },
+ {
+  "id": "lat-pulldown",
+  "name": "Lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/lat-pulldown"
+ },
+ {
+  "id": "barbell-forward-lunge",
+  "name": "Barbell forward lunge",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-forward-lunge"
+ },
+ {
+  "id": "alternating-lying-leg-raise",
+  "name": "Alternating lying leg raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/alternating-lying-leg-raise"
+ },
+ {
+  "id": "wide-grip-barbell-overhead-press",
+  "name": "Wide grip barbell overhead press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Side delts",
+   "Front delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/wide-grip-barbell-overhead-press"
+ },
+ {
+  "id": "assisted-pull-up",
+  "name": "Assisted pull up",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/assisted-pull-up"
+ },
+ {
+  "id": "treadmill-walk",
+  "name": "Treadmill walk",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Calves",
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/treadmill-walk"
+ },
+ {
+  "id": "90-90-hip-stretch",
+  "name": "90/90 hip stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Outer hips"
+  ],
+  "video": "https://fitnessfootage.com/clip/90-90-hip-stretch"
+ },
+ {
+  "id": "machine-reverse-fly",
+  "name": "Machine reverse fly",
+  "group": "Shoulders",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-reverse-fly"
+ },
+ {
+  "id": "bent-over-straight-arm-pulldown",
+  "name": "Bent over straight arm pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/bent-over-straight-arm-pulldown"
+ },
+ {
+  "id": "single-leg-dumbbell-romanian-deadlift",
+  "name": "Single leg dumbbell Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Advanced",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-dumbbell-romanian-deadlift"
+ },
+ {
+  "id": "rope-overhead-triceps-extension",
+  "name": "Rope overhead triceps extension",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/rope-overhead-triceps-extension"
+ },
+ {
+  "id": "incline-barbell-bench-press",
+  "name": "Incline barbell bench press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Upper chest",
+   "Front delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-barbell-bench-press"
+ },
+ {
+  "id": "table-inverted-row",
+  "name": "Table inverted row",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Upper back",
+   "Lats",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/table-inverted-row"
+ },
+ {
+  "id": "bent-over-dumbbell-row",
+  "name": "Bent over dumbbell row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Lats",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/bent-over-dumbbell-row"
+ },
+ {
+  "id": "standing-forward-fold",
+  "name": "Standing forward fold",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Lower back",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-forward-fold"
+ },
+ {
+  "id": "seated-hip-adduction-machine",
+  "name": "Seated hip adduction machine",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-hip-adduction-machine"
+ },
+ {
+  "id": "incline-push-up",
+  "name": "Incline push up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-push-up"
+ },
+ {
+  "id": "upright-stationary-bike",
+  "name": "Upright stationary bike",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Hamstrings",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/upright-stationary-bike"
+ },
+ {
+  "id": "jumping-jack",
+  "name": "Jumping jack",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Calves",
+   "Side delts",
+   "Quads",
+   "Outer hips"
+  ],
+  "video": "https://fitnessfootage.com/clip/jumping-jack"
+ },
+ {
+  "id": "smith-machine-incline-bench-press",
+  "name": "Smith machine incline bench press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Upper chest",
+   "Front delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/smith-machine-incline-bench-press"
+ },
+ {
+  "id": "dumbbell-step-up",
+  "name": "Dumbbell step up",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-step-up"
+ },
+ {
+  "id": "standing-rope-face-pull",
+  "name": "Standing rope face pull",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back",
+   "Rotator cuff"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-rope-face-pull"
+ },
+ {
+  "id": "wide-grip-lat-pulldown",
+  "name": "Wide grip lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/wide-grip-lat-pulldown"
+ },
+ {
+  "id": "bicycle-crunch",
+  "name": "Bicycle crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/bicycle-crunch"
+ },
+ {
+  "id": "kneeling-cable-crunch",
+  "name": "Kneeling cable crunch",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-cable-crunch"
+ },
+ {
+  "id": "staggered-stance-squat",
+  "name": "Staggered stance squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/staggered-stance-squat"
+ },
+ {
+  "id": "single-leg-balance-with-leg-swing",
+  "name": "Single leg balance with leg swing",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Outer hips",
+   "Hip flexors",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-balance-with-leg-swing"
+ },
+ {
+  "id": "couch-stretch-on-bench",
+  "name": "Couch stretch on bench",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/couch-stretch-on-bench"
+ },
+ {
+  "id": "single-leg-balance-cross-punch",
+  "name": "Single leg balance cross punch",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Shoulders",
+   "Abs",
+   "Obliques",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-balance-cross-punch"
+ },
+ {
+  "id": "standing-dumbbell-calf-raise",
+  "name": "Standing dumbbell calf raise",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-dumbbell-calf-raise"
+ },
+ {
+  "id": "roman-chair-side-crunch",
+  "name": "Roman chair side crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/roman-chair-side-crunch"
+ },
+ {
+  "id": "seated-single-arm-lat-pulldown",
+  "name": "Seated single arm lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-single-arm-lat-pulldown"
+ },
+ {
+  "id": "walking",
+  "name": "Walking",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Calves",
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/walking"
+ },
+ {
+  "id": "seated-figure-four-stretch",
+  "name": "Seated figure four stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Outer hips"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-figure-four-stretch"
+ },
+ {
+  "id": "rope-cable-hammer-curl",
+  "name": "Rope cable hammer curl",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/rope-cable-hammer-curl"
+ },
+ {
+  "id": "angled-leg-press",
+  "name": "Angled leg press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/angled-leg-press"
+ },
+ {
+  "id": "box-squat",
+  "name": "Box squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/box-squat"
+ },
+ {
+  "id": "dumbbell-russian-twist",
+  "name": "Dumbbell Russian twist",
+  "group": "Core",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-russian-twist"
+ },
+ {
+  "id": "machine-chest-press",
+  "name": "Machine chest press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-chest-press"
+ },
+ {
+  "id": "raised-leg-twisting-crunch",
+  "name": "Raised leg twisting crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/raised-leg-twisting-crunch"
+ },
+ {
+  "id": "barbell-box-squat",
+  "name": "Barbell box squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-box-squat"
+ },
+ {
+  "id": "barbell-overhead-press",
+  "name": "Barbell overhead press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-overhead-press"
+ },
+ {
+  "id": "chin-up",
+  "name": "Chin up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Biceps",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/chin-up"
+ },
+ {
+  "id": "standing-calf-raise",
+  "name": "Standing calf raise",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-calf-raise"
+ },
+ {
+  "id": "atomic-sit-up",
+  "name": "Atomic sit up",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/atomic-sit-up"
+ },
+ {
+  "id": "chest-supported-t-bar-row",
+  "name": "Chest supported T bar row",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Lats",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/chest-supported-t-bar-row"
+ },
+ {
+  "id": "shoulder-width-lat-pulldown",
+  "name": "Shoulder width lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/shoulder-width-lat-pulldown"
+ },
+ {
+  "id": "elliptical-trainer",
+  "name": "Elliptical trainer",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/elliptical-trainer"
+ },
+ {
+  "id": "barbell-skull-crusher",
+  "name": "Barbell skull crusher",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-skull-crusher"
+ },
+ {
+  "id": "seated-two-arm-dumbbell-triceps-extension",
+  "name": "Seated two arm dumbbell triceps extension",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-two-arm-dumbbell-triceps-extension"
+ },
+ {
+  "id": "high-bar-back-squat",
+  "name": "High bar back squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-bar-back-squat"
+ },
+ {
+  "id": "hollow-body-hold",
+  "name": "Hollow body hold",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/hollow-body-hold"
+ },
+ {
+  "id": "band-face-pull",
+  "name": "Band face pull",
+  "group": "Shoulders",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back",
+   "Rotator cuff"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-face-pull"
+ },
+ {
+  "id": "mid-height-cable-fly",
+  "name": "Mid height cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/mid-height-cable-fly"
+ },
+ {
+  "id": "overhand-single-arm-cable-pushdown",
+  "name": "Overhand single arm cable pushdown",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/overhand-single-arm-cable-pushdown"
+ },
+ {
+  "id": "rowing-machine",
+  "name": "Rowing machine",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Middle back",
+   "Lats",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/rowing-machine"
+ },
+ {
+  "id": "cat-cow-stretch",
+  "name": "Cat cow stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Middle back",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/cat-cow-stretch"
+ },
+ {
+  "id": "seated-barbell-overhead-press",
+  "name": "Seated barbell overhead press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-barbell-overhead-press"
+ },
+ {
+  "id": "bench-dip",
+  "name": "Bench dip",
+  "group": "Arms",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/bench-dip"
+ },
+ {
+  "id": "rounded-back-extension",
+  "name": "Rounded back extension",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/rounded-back-extension"
+ },
+ {
+  "id": "air-bike",
+  "name": "Air bike",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/air-bike"
+ },
+ {
+  "id": "single-leg-romanian-deadlift",
+  "name": "Single leg Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-romanian-deadlift"
+ },
+ {
+  "id": "bodyweight-squat",
+  "name": "Bodyweight squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/bodyweight-squat"
+ },
+ {
+  "id": "leg-raise-with-hip-lift",
+  "name": "Leg raise with hip lift",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/leg-raise-with-hip-lift"
+ },
+ {
+  "id": "standing-cable-chest-press",
+  "name": "Standing cable chest press",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-chest-press"
+ },
+ {
+  "id": "plate-loaded-chest-press",
+  "name": "Plate loaded chest press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/plate-loaded-chest-press"
+ },
+ {
+  "id": "barbell-military-press",
+  "name": "Barbell military press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-military-press"
+ },
+ {
+  "id": "high-knees",
+  "name": "High knees",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Quads",
+   "Calves",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-knees"
+ },
+ {
+  "id": "dip-bar-leg-raise",
+  "name": "Dip bar leg raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/dip-bar-leg-raise"
+ },
+ {
+  "id": "alternating-knee-hug-crunch",
+  "name": "Alternating knee hug crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/alternating-knee-hug-crunch"
+ },
+ {
+  "id": "prone-y-raise",
+  "name": "Prone Y raise",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Traps",
+   "Rear delts",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/prone-y-raise"
+ },
+ {
+  "id": "standing-cable-crunch",
+  "name": "Standing cable crunch",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-crunch"
+ },
+ {
+  "id": "cable-bar-overhead-triceps-extension",
+  "name": "Cable bar overhead triceps extension",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-bar-overhead-triceps-extension"
+ },
+ {
+  "id": "high-pulley-overhead-triceps-extension",
+  "name": "High pulley overhead triceps extension",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-pulley-overhead-triceps-extension"
+ },
+ {
+  "id": "childs-pose",
+  "name": "Child's pose",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Lats",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/childs-pose"
+ },
+ {
+  "id": "dumbbell-side-bend",
+  "name": "Dumbbell side bend",
+  "group": "Core",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-side-bend"
+ },
+ {
+  "id": "standing-cable-glute-kickback",
+  "name": "Standing cable glute kickback",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-glute-kickback"
+ },
+ {
+  "id": "barbell-walking-lunge",
+  "name": "Barbell walking lunge",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-walking-lunge"
+ },
+ {
+  "id": "wide-grip-seated-cable-row",
+  "name": "Wide grip seated cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Upper back",
+   "Middle back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/wide-grip-seated-cable-row"
+ },
+ {
+  "id": "high-foot-leg-press",
+  "name": "High foot leg press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-foot-leg-press"
+ },
+ {
+  "id": "lying-dumbbell-leg-curl",
+  "name": "Lying dumbbell leg curl",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/lying-dumbbell-leg-curl"
+ },
+ {
+  "id": "plank-dumbbell-lateral-raise",
+  "name": "Plank dumbbell lateral raise",
+  "group": "Core",
+  "equipment": "Dumbbells",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Side delts",
+   "Rear delts",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/plank-dumbbell-lateral-raise"
+ },
+ {
+  "id": "v-bar-lat-pulldown",
+  "name": "V bar lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/v-bar-lat-pulldown"
+ },
+ {
+  "id": "lying-machine-chest-press",
+  "name": "Lying machine chest press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/lying-machine-chest-press"
+ },
+ {
+  "id": "seated-bench-leg-circle",
+  "name": "Seated bench leg circle",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-bench-leg-circle"
+ },
+ {
+  "id": "single-leg-cable-leg-extension",
+  "name": "Single leg cable leg extension",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-cable-leg-extension"
+ },
+ {
+  "id": "lat-focused-seated-cable-row",
+  "name": "Lat focused seated cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/lat-focused-seated-cable-row"
+ },
+ {
+  "id": "standing-straight-arm-pulldown",
+  "name": "Standing straight arm pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-straight-arm-pulldown"
+ },
+ {
+  "id": "two-hand-dumbbell-front-raise",
+  "name": "Two hand dumbbell front raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/two-hand-dumbbell-front-raise"
+ },
+ {
+  "id": "plate-loaded-shoulder-press",
+  "name": "Plate loaded shoulder press",
+  "group": "Shoulders",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/plate-loaded-shoulder-press"
+ },
+ {
+  "id": "underhand-single-arm-cable-pushdown",
+  "name": "Underhand single arm cable pushdown",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/underhand-single-arm-cable-pushdown"
+ },
+ {
+  "id": "half-kneeling-rope-face-pull",
+  "name": "Half kneeling rope face pull",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Rear delts",
+   "Upper back",
+   "Rotator cuff"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-rope-face-pull"
+ },
+ {
+  "id": "dumbbell-walking-lunge",
+  "name": "Dumbbell walking lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-walking-lunge"
+ },
+ {
+  "id": "assisted-dip-machine",
+  "name": "Assisted dip machine",
+  "group": "Arms",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/assisted-dip-machine"
+ },
+ {
+  "id": "seated-machine-shoulder-press",
+  "name": "Seated machine shoulder press",
+  "group": "Shoulders",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-machine-shoulder-press"
+ },
+ {
+  "id": "dumbbell-split-squat",
+  "name": "Dumbbell split squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-split-squat"
+ },
+ {
+  "id": "cable-hip-abduction",
+  "name": "Cable hip abduction",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-hip-abduction"
+ },
+ {
+  "id": "dumbbell-pullover",
+  "name": "Dumbbell pullover",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Lats",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-pullover"
+ },
+ {
+  "id": "heel-touch-crunch",
+  "name": "Heel touch crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/heel-touch-crunch"
+ },
+ {
+  "id": "narrow-grip-seated-cable-row",
+  "name": "Narrow grip seated cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Lats",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/narrow-grip-seated-cable-row"
+ },
+ {
+  "id": "seated-leg-extension",
+  "name": "Seated leg extension",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-leg-extension"
+ },
+ {
+  "id": "machine-seated-calf-raise",
+  "name": "Machine seated calf raise",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-seated-calf-raise"
+ },
+ {
+  "id": "standing-elbow-to-knee-crunch",
+  "name": "Standing elbow to knee crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-elbow-to-knee-crunch"
+ },
+ {
+  "id": "small-ball-crunch",
+  "name": "Small ball crunch",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/small-ball-crunch"
+ },
+ {
+  "id": "single-arm-cable-lateral-raise",
+  "name": "Single arm cable lateral raise",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-cable-lateral-raise"
+ },
+ {
+  "id": "barbell-front-squat",
+  "name": "Barbell front squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Upper back",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-front-squat"
+ },
+ {
+  "id": "incline-alternating-dumbbell-curl",
+  "name": "Incline alternating dumbbell curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-alternating-dumbbell-curl"
+ },
+ {
+  "id": "machine-chest-fly",
+  "name": "Machine chest fly",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-chest-fly"
+ },
+ {
+  "id": "standing-dumbbell-overhead-press",
+  "name": "Standing dumbbell overhead press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-dumbbell-overhead-press"
+ },
+ {
+  "id": "heel-glute-bridge",
+  "name": "Heel glute bridge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/heel-glute-bridge"
+ },
+ {
+  "id": "stair-climber",
+  "name": "Stair climber",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Quads",
+   "Calves",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/stair-climber"
+ },
+ {
+  "id": "dumbbell-biceps-curl",
+  "name": "Dumbbell biceps curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-biceps-curl"
+ },
+ {
+  "id": "forearm-plank",
+  "name": "Forearm plank",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/forearm-plank"
+ },
+ {
+  "id": "single-to-double-leg-raise",
+  "name": "Single to double leg raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-to-double-leg-raise"
+ },
+ {
+  "id": "decline-push-up",
+  "name": "Decline push up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Upper chest",
+   "Front delts",
+   "Triceps",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/decline-push-up"
+ },
+ {
+  "id": "close-grip-push-up",
+  "name": "Close grip push up",
+  "group": "Arms",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/close-grip-push-up"
+ },
+ {
+  "id": "supinating-dumbbell-curl",
+  "name": "Supinating dumbbell curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/supinating-dumbbell-curl"
+ },
+ {
+  "id": "close-grip-lat-pulldown",
+  "name": "Close grip lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/close-grip-lat-pulldown"
+ },
+ {
+  "id": "incline-dumbbell-fly",
+  "name": "Incline dumbbell fly",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Upper chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-dumbbell-fly"
+ },
+ {
+  "id": "barbell-shrug",
+  "name": "Barbell shrug",
+  "group": "Back",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Traps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-shrug"
+ },
+ {
+  "id": "machine-calf-press",
+  "name": "Machine calf press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-calf-press"
+ },
+ {
+  "id": "incline-dumbbell-reverse-fly",
+  "name": "Incline dumbbell reverse fly",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-dumbbell-reverse-fly"
+ },
+ {
+  "id": "barbell-overhead-shrug",
+  "name": "Barbell overhead shrug",
+  "group": "Back",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Traps",
+   "Shoulders",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-overhead-shrug"
+ },
+ {
+  "id": "hack-squat",
+  "name": "Hack squat",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/hack-squat"
+ },
+ {
+  "id": "assisted-chest-dip",
+  "name": "Assisted chest dip",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/assisted-chest-dip"
+ },
+ {
+  "id": "alternating-leg-extension-on-back",
+  "name": "Alternating leg extension on back",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/alternating-leg-extension-on-back"
+ },
+ {
+  "id": "half-kneeling-single-arm-cable-pulldown",
+  "name": "Half kneeling single arm cable pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-single-arm-cable-pulldown"
+ },
+ {
+  "id": "band-bent-over-row",
+  "name": "Band bent over row",
+  "group": "Back",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-bent-over-row"
+ },
+ {
+  "id": "machine-preacher-curl",
+  "name": "Machine preacher curl",
+  "group": "Arms",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-preacher-curl"
+ },
+ {
+  "id": "v-bar-seated-cable-row",
+  "name": "V bar seated cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/v-bar-seated-cable-row"
+ },
+ {
+  "id": "kneeling-barbell-squat",
+  "name": "Kneeling barbell squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-barbell-squat"
+ },
+ {
+  "id": "barbell-upright-row",
+  "name": "Barbell upright row",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Side delts",
+   "Traps",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-upright-row"
+ },
+ {
+  "id": "feet-elevated-glute-bridge",
+  "name": "Feet elevated glute bridge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/feet-elevated-glute-bridge"
+ },
+ {
+  "id": "knee-push-up",
+  "name": "Knee push up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/knee-push-up"
+ },
+ {
+  "id": "seated-alternating-dumbbell-curl",
+  "name": "Seated alternating dumbbell curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-alternating-dumbbell-curl"
+ },
+ {
+  "id": "dumbbell-shrug",
+  "name": "Dumbbell shrug",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Traps",
+   "Upper back",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-shrug"
+ },
+ {
+  "id": "plank-bird-dog",
+  "name": "Plank bird dog",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Lower back",
+   "Glutes",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/plank-bird-dog"
+ },
+ {
+  "id": "single-arm-dumbbell-overhead-carry",
+  "name": "Single arm dumbbell overhead carry",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Shoulders",
+   "Triceps",
+   "Abs",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-dumbbell-overhead-carry"
+ },
+ {
+  "id": "cable-triceps-kickback",
+  "name": "Cable triceps kickback",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-triceps-kickback"
+ },
+ {
+  "id": "standing-band-hip-abduction",
+  "name": "Standing band hip abduction",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-hip-abduction"
+ },
+ {
+  "id": "pendlay-row",
+  "name": "Pendlay row",
+  "group": "Back",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Middle back",
+   "Lats",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/pendlay-row"
+ },
+ {
+  "id": "machine-lateral-raise",
+  "name": "Machine lateral raise",
+  "group": "Shoulders",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-lateral-raise"
+ },
+ {
+  "id": "hanging-knee-raise",
+  "name": "Hanging knee raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/hanging-knee-raise"
+ },
+ {
+  "id": "45-degree-back-extension",
+  "name": "45 degree back extension",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Lower back",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/45-degree-back-extension"
+ },
+ {
+  "id": "glute-bridge-with-hip-abduction",
+  "name": "Glute bridge with hip abduction",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Outer hips",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/glute-bridge-with-hip-abduction"
+ },
+ {
+  "id": "dumbbell-triceps-kickback",
+  "name": "Dumbbell triceps kickback",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-triceps-kickback"
+ },
+ {
+  "id": "incline-cable-fly",
+  "name": "Incline cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Upper chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-cable-fly"
+ },
+ {
+  "id": "single-leg-dumbbell-hip-thrust",
+  "name": "Single leg dumbbell hip thrust",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-dumbbell-hip-thrust"
+ },
+ {
+  "id": "kettlebell-farmers-carry",
+  "name": "Kettlebell farmer's carry",
+  "group": "Arms",
+  "equipment": "Kettlebell",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms",
+   "Traps",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/kettlebell-farmers-carry"
+ },
+ {
+  "id": "barbell-hack-squat",
+  "name": "Barbell hack squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-hack-squat"
+ },
+ {
+  "id": "reverse-lunge",
+  "name": "Reverse lunge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/reverse-lunge"
+ },
+ {
+  "id": "step-up",
+  "name": "Step up",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/step-up"
+ },
+ {
+  "id": "bird-dog-crunch",
+  "name": "Bird dog crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Lower back",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/bird-dog-crunch"
+ },
+ {
+  "id": "dumbbell-farmers-carry",
+  "name": "Dumbbell farmer's carry",
+  "group": "Cardio",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms",
+   "Traps",
+   "Abs",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-farmers-carry"
+ },
+ {
+  "id": "standing-band-pallof-press",
+  "name": "Standing band Pallof press",
+  "group": "Core",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-pallof-press"
+ },
+ {
+  "id": "half-kneeling-cable-pallof-press",
+  "name": "Half kneeling cable Pallof press",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-cable-pallof-press"
+ },
+ {
+  "id": "frog-pump",
+  "name": "Frog pump",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Outer hips"
+  ],
+  "video": "https://fitnessfootage.com/clip/frog-pump"
+ },
+ {
+  "id": "dumbbell-suitcase-carry",
+  "name": "Dumbbell suitcase carry",
+  "group": "Core",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Forearms",
+   "Traps",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-suitcase-carry"
+ },
+ {
+  "id": "low-cable-pallof-press",
+  "name": "Low cable Pallof press",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/low-cable-pallof-press"
+ },
+ {
+  "id": "band-assisted-pull-up",
+  "name": "Band assisted pull up",
+  "group": "Back",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-assisted-pull-up"
+ },
+ {
+  "id": "low-lunge-stretch",
+  "name": "Low lunge stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/low-lunge-stretch"
+ },
+ {
+  "id": "glute-kickback-to-fire-hydrant",
+  "name": "Glute kickback to fire hydrant",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Outer hips",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/glute-kickback-to-fire-hydrant"
+ },
+ {
+  "id": "pike-push-up",
+  "name": "Pike push up",
+  "group": "Shoulders",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Triceps",
+   "Upper chest"
+  ],
+  "video": "https://fitnessfootage.com/clip/pike-push-up"
+ },
+ {
+  "id": "close-grip-chin-up",
+  "name": "Close grip chin up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Lats",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/close-grip-chin-up"
+ },
+ {
+  "id": "squat-jump",
+  "name": "Squat jump",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/squat-jump"
+ },
+ {
+  "id": "clamshell",
+  "name": "Clamshell",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/clamshell"
+ },
+ {
+  "id": "march-in-place",
+  "name": "March in place",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Quads",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/march-in-place"
+ },
+ {
+  "id": "standing-glute-kickback",
+  "name": "Standing glute kickback",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-glute-kickback"
+ },
+ {
+  "id": "side-plank-clamshell",
+  "name": "Side plank clamshell",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Outer hips",
+   "Glutes",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/side-plank-clamshell"
+ },
+ {
+  "id": "broad-jump",
+  "name": "Broad jump",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Quads",
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/broad-jump"
+ },
+ {
+  "id": "low-to-high-cable-woodchop",
+  "name": "Low to high cable woodchop",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/low-to-high-cable-woodchop"
+ },
+ {
+  "id": "dumbbell-push-press",
+  "name": "Dumbbell push press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Shoulders",
+   "Triceps",
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-push-press"
+ },
+ {
+  "id": "pelvic-tilt-glute-bridge",
+  "name": "Pelvic tilt glute bridge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/pelvic-tilt-glute-bridge"
+ },
+ {
+  "id": "nordic-hamstring-curl",
+  "name": "Nordic hamstring curl",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Hamstrings",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/nordic-hamstring-curl"
+ },
+ {
+  "id": "lying-pelvic-tilt",
+  "name": "Lying pelvic tilt",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/lying-pelvic-tilt"
+ },
+ {
+  "id": "single-leg-hip-thrust",
+  "name": "Single leg hip thrust",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-hip-thrust"
+ },
+ {
+  "id": "squat-tuck-jump",
+  "name": "Squat tuck jump",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/squat-tuck-jump"
+ },
+ {
+  "id": "dead-bug-hold",
+  "name": "Dead bug hold",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/dead-bug-hold"
+ },
+ {
+  "id": "high-to-low-dumbbell-woodchop",
+  "name": "High to low dumbbell woodchop",
+  "group": "Core",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-to-low-dumbbell-woodchop"
+ },
+ {
+  "id": "supported-sissy-squat",
+  "name": "Supported sissy squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/supported-sissy-squat"
+ },
+ {
+  "id": "medicine-ball-wall-chest-pass",
+  "name": "Medicine ball wall chest pass",
+  "group": "Chest",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/medicine-ball-wall-chest-pass"
+ },
+ {
+  "id": "bent-knee-inverted-row",
+  "name": "Bent knee inverted row",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Upper back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/bent-knee-inverted-row"
+ },
+ {
+  "id": "skater-hop",
+  "name": "Skater hop",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Outer hips",
+   "Quads",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/skater-hop"
+ },
+ {
+  "id": "barbell-push-press",
+  "name": "Barbell push press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-push-press"
+ },
+ {
+  "id": "hang-power-clean",
+  "name": "Hang power clean",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/hang-power-clean"
+ },
+ {
+  "id": "dumbbell-power-clean",
+  "name": "Dumbbell power clean",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-power-clean"
+ },
+ {
+  "id": "banded-clamshell",
+  "name": "Banded clamshell",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/banded-clamshell"
+ },
+ {
+  "id": "barbell-jump-squat",
+  "name": "Barbell jump squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-jump-squat"
+ },
+ {
+  "id": "medicine-ball-rotational-throw",
+  "name": "Medicine ball rotational throw",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Shoulders",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/medicine-ball-rotational-throw"
+ },
+ {
+  "id": "partner-medicine-ball-overhead-throw",
+  "name": "Partner medicine ball overhead throw",
+  "group": "Shoulders",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Shoulders",
+   "Lats",
+   "Triceps",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/partner-medicine-ball-overhead-throw"
+ },
+ {
+  "id": "toes-to-bar",
+  "name": "Toes to bar",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Hip flexors",
+   "Lats",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/toes-to-bar"
+ },
+ {
+  "id": "pistol-squat-to-box",
+  "name": "Pistol squat to box",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/pistol-squat-to-box"
+ },
+ {
+  "id": "lateral-cone-hop",
+  "name": "Lateral cone hop",
+  "group": "Legs",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Calves",
+   "Quads",
+   "Glutes",
+   "Outer hips"
+  ],
+  "video": "https://fitnessfootage.com/clip/lateral-cone-hop"
+ },
+ {
+  "id": "wall-handstand-hold",
+  "name": "Wall handstand hold",
+  "group": "Shoulders",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Shoulders",
+   "Triceps",
+   "Traps",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/wall-handstand-hold"
+ },
+ {
+  "id": "l-sit",
+  "name": "L sit",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Hip flexors",
+   "Triceps",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/l-sit"
+ },
+ {
+  "id": "l-sit-pull-up",
+  "name": "L sit pull up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Lats",
+   "Abs",
+   "Hip flexors",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/l-sit-pull-up"
+ },
+ {
+  "id": "ring-muscle-up",
+  "name": "Ring muscle up",
+  "group": "Back",
+  "equipment": "Accessories",
+  "level": "Advanced",
+  "muscles": [
+   "Lats",
+   "Chest",
+   "Triceps",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/ring-muscle-up"
+ },
+ {
+  "id": "shrimp-squat",
+  "name": "Shrimp squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/shrimp-squat"
+ },
+ {
+  "id": "pistol-squat",
+  "name": "Pistol squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/pistol-squat"
+ },
+ {
+  "id": "wall-handstand-push-up",
+  "name": "Wall handstand push up",
+  "group": "Shoulders",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Shoulders",
+   "Triceps",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/wall-handstand-push-up"
+ },
+ {
+  "id": "decline-bench-crunch",
+  "name": "Decline bench crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/decline-bench-crunch"
+ },
+ {
+  "id": "single-arm-cross-body-crunch",
+  "name": "Single arm cross body crunch",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-cross-body-crunch"
+ },
+ {
+  "id": "seated-machine-row",
+  "name": "Seated machine row",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Lats",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-machine-row"
+ },
+ {
+  "id": "seated-band-row",
+  "name": "Seated band row",
+  "group": "Back",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Lats",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-band-row"
+ },
+ {
+  "id": "barbell-preacher-curl",
+  "name": "Barbell preacher curl",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-preacher-curl"
+ },
+ {
+  "id": "dumbbell-concentration-curl",
+  "name": "Dumbbell concentration curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-concentration-curl"
+ },
+ {
+  "id": "dumbbell-21s",
+  "name": "Dumbbell 21s",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-21s"
+ },
+ {
+  "id": "leg-press-on-toes",
+  "name": "Leg press on toes",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Calves",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/leg-press-on-toes"
+ },
+ {
+  "id": "jog-in-place",
+  "name": "Jog in place",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Calves",
+   "Quads",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/jog-in-place"
+ },
+ {
+  "id": "high-to-low-cable-crossover",
+  "name": "High to low cable crossover",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-to-low-cable-crossover"
+ },
+ {
+  "id": "standing-arm-crossover",
+  "name": "Standing arm crossover",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Rear delts",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-arm-crossover"
+ },
+ {
+  "id": "captains-chair-knee-raise",
+  "name": "Captain's chair knee raise",
+  "group": "Core",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/captains-chair-knee-raise"
+ },
+ {
+  "id": "band-lateral-raise",
+  "name": "Band lateral raise",
+  "group": "Shoulders",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-lateral-raise"
+ },
+ {
+  "id": "90-90-hip-switch",
+  "name": "90/90 hip switch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/90-90-hip-switch"
+ },
+ {
+  "id": "pigeon-pose",
+  "name": "Pigeon pose",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Outer hips",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/pigeon-pose"
+ },
+ {
+  "id": "band-triceps-pushdown",
+  "name": "Band triceps pushdown",
+  "group": "Arms",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-triceps-pushdown"
+ },
+ {
+  "id": "arms-crossed-sit-up",
+  "name": "Arms crossed sit up",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/arms-crossed-sit-up"
+ },
+ {
+  "id": "lying-leg-raise",
+  "name": "Lying leg raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/lying-leg-raise"
+ },
+ {
+  "id": "seated-crunch-machine",
+  "name": "Seated crunch machine",
+  "group": "Core",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-crunch-machine"
+ },
+ {
+  "id": "high-plank-knee-tap",
+  "name": "High plank knee tap",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Shoulders",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-plank-knee-tap"
+ },
+ {
+  "id": "kneeling-plank-hip-raise",
+  "name": "Kneeling plank hip raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-plank-hip-raise"
+ },
+ {
+  "id": "plank-shoulder-tap",
+  "name": "Plank shoulder tap",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/plank-shoulder-tap"
+ },
+ {
+  "id": "v-up",
+  "name": "V up",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/v-up"
+ },
+ {
+  "id": "inchworm",
+  "name": "Inchworm",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Shoulders",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/inchworm"
+ },
+ {
+  "id": "single-arm-plank-dumbbell-row",
+  "name": "Single arm plank dumbbell row",
+  "group": "Core",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Lats",
+   "Middle back",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-plank-dumbbell-row"
+ },
+ {
+  "id": "underhand-machine-high-row",
+  "name": "Underhand machine high row",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/underhand-machine-high-row"
+ },
+ {
+  "id": "suspension-row",
+  "name": "Suspension row",
+  "group": "Back",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Upper back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/suspension-row"
+ },
+ {
+  "id": "kneeling-band-lat-pulldown",
+  "name": "Kneeling band lat pulldown",
+  "group": "Back",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-band-lat-pulldown"
+ },
+ {
+  "id": "weight-plate-gorilla-row",
+  "name": "Weight plate gorilla row",
+  "group": "Back",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/weight-plate-gorilla-row"
+ },
+ {
+  "id": "prone-back-extension",
+  "name": "Prone back extension",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Upper back",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/prone-back-extension"
+ },
+ {
+  "id": "barbell-reverse-curl",
+  "name": "Barbell reverse curl",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-reverse-curl"
+ },
+ {
+  "id": "ez-bar-curl",
+  "name": "EZ bar curl",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/ez-bar-curl"
+ },
+ {
+  "id": "band-biceps-curl",
+  "name": "Band biceps curl",
+  "group": "Arms",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-biceps-curl"
+ },
+ {
+  "id": "seated-dumbbell-calf-raise",
+  "name": "Seated dumbbell calf raise",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-dumbbell-calf-raise"
+ },
+ {
+  "id": "smith-machine-calf-raise",
+  "name": "Smith machine calf raise",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/smith-machine-calf-raise"
+ },
+ {
+  "id": "single-leg-calf-raise-on-a-step",
+  "name": "Single leg calf raise on a step",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-calf-raise-on-a-step"
+ },
+ {
+  "id": "treadmill-run",
+  "name": "Treadmill run",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Hamstrings",
+   "Calves",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/treadmill-run"
+ },
+ {
+  "id": "fast-high-knee-march",
+  "name": "Fast high knee march",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Quads",
+   "Calves",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/fast-high-knee-march"
+ },
+ {
+  "id": "butt-kicks",
+  "name": "Butt kicks",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/butt-kicks"
+ },
+ {
+  "id": "ski-erg",
+  "name": "Ski erg",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Triceps",
+   "Abs",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/ski-erg"
+ },
+ {
+  "id": "recumbent-bike",
+  "name": "Recumbent bike",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Hamstrings",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/recumbent-bike"
+ },
+ {
+  "id": "wall-push-up",
+  "name": "Wall push up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/wall-push-up"
+ },
+ {
+  "id": "standing-band-chest-press",
+  "name": "Standing band chest press",
+  "group": "Chest",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-chest-press"
+ },
+ {
+  "id": "standing-band-chest-fly",
+  "name": "Standing band chest fly",
+  "group": "Chest",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-chest-fly"
+ },
+ {
+  "id": "dumbbell-floor-press",
+  "name": "Dumbbell floor press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-floor-press"
+ },
+ {
+  "id": "barbell-floor-press",
+  "name": "Barbell floor press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-floor-press"
+ },
+ {
+  "id": "smith-machine-bench-press",
+  "name": "Smith machine bench press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/smith-machine-bench-press"
+ },
+ {
+  "id": "decline-dumbbell-bench-press",
+  "name": "Decline dumbbell bench press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/decline-dumbbell-bench-press"
+ },
+ {
+  "id": "doorway-chest-stretch",
+  "name": "Doorway chest stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/doorway-chest-stretch"
+ },
+ {
+  "id": "seated-barbell-wrist-curl",
+  "name": "Seated barbell wrist curl",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-barbell-wrist-curl"
+ },
+ {
+  "id": "seated-dumbbell-reverse-wrist-curl",
+  "name": "Seated dumbbell reverse wrist curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-dumbbell-reverse-wrist-curl"
+ },
+ {
+  "id": "smith-machine-hip-thrust",
+  "name": "Smith machine hip thrust",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/smith-machine-hip-thrust"
+ },
+ {
+  "id": "band-squat",
+  "name": "Band squat",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-squat"
+ },
+ {
+  "id": "band-deadlift",
+  "name": "Band deadlift",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-deadlift"
+ },
+ {
+  "id": "glute-bridge-march",
+  "name": "Glute bridge march",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/glute-bridge-march"
+ },
+ {
+  "id": "cossack-squat",
+  "name": "Cossack squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Inner thighs",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/cossack-squat"
+ },
+ {
+  "id": "trap-bar-deadlift",
+  "name": "Trap bar deadlift",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/trap-bar-deadlift"
+ },
+ {
+  "id": "barbell-sumo-deadlift",
+  "name": "Barbell sumo deadlift",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Inner thighs",
+   "Quads",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-sumo-deadlift"
+ },
+ {
+  "id": "kettlebell-deadlift",
+  "name": "Kettlebell deadlift",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/kettlebell-deadlift"
+ },
+ {
+  "id": "rack-pull",
+  "name": "Rack pull",
+  "group": "Back",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Lower back",
+   "Glutes",
+   "Hamstrings",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/rack-pull"
+ },
+ {
+  "id": "barbell-good-morning",
+  "name": "Barbell good morning",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-good-morning"
+ },
+ {
+  "id": "smith-machine-squat",
+  "name": "Smith machine squat",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/smith-machine-squat"
+ },
+ {
+  "id": "dumbbell-squat",
+  "name": "Dumbbell squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-squat"
+ },
+ {
+  "id": "dumbbell-sumo-goblet-squat",
+  "name": "Dumbbell sumo goblet squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-sumo-goblet-squat"
+ },
+ {
+  "id": "dumbbell-bulgarian-split-squat",
+  "name": "Dumbbell Bulgarian split squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-bulgarian-split-squat"
+ },
+ {
+  "id": "dumbbell-reverse-lunge",
+  "name": "Dumbbell reverse lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-reverse-lunge"
+ },
+ {
+  "id": "alternating-side-lunge",
+  "name": "Alternating side lunge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/alternating-side-lunge"
+ },
+ {
+  "id": "dumbbell-thruster",
+  "name": "Dumbbell thruster",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Shoulders",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-thruster"
+ },
+ {
+  "id": "narrow-stance-wall-sit",
+  "name": "Narrow stance wall sit",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/narrow-stance-wall-sit"
+ },
+ {
+  "id": "sit-to-stand",
+  "name": "Sit to stand",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/sit-to-stand"
+ },
+ {
+  "id": "seated-march",
+  "name": "Seated march",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Abs",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-march"
+ },
+ {
+  "id": "hip-thrust",
+  "name": "Hip thrust",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/hip-thrust"
+ },
+ {
+  "id": "lying-band-leg-curl",
+  "name": "Lying band leg curl",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/lying-band-leg-curl"
+ },
+ {
+  "id": "single-leg-band-leg-extension",
+  "name": "Single leg band leg extension",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-band-leg-extension"
+ },
+ {
+  "id": "stability-ball-leg-curl",
+  "name": "Stability ball leg curl",
+  "group": "Legs",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/stability-ball-leg-curl"
+ },
+ {
+  "id": "banded-side-step",
+  "name": "Banded side step",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/banded-side-step"
+ },
+ {
+  "id": "cable-hip-adduction",
+  "name": "Cable hip adduction",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-hip-adduction"
+ },
+ {
+  "id": "side-lying-leg-raise",
+  "name": "Side lying leg raise",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/side-lying-leg-raise"
+ },
+ {
+  "id": "machine-belt-squat",
+  "name": "Machine belt squat",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-belt-squat"
+ },
+ {
+  "id": "landmine-squat",
+  "name": "Landmine squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/landmine-squat"
+ },
+ {
+  "id": "single-arm-kettlebell-hang-clean",
+  "name": "Single arm kettlebell hang clean",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Upper back",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-kettlebell-hang-clean"
+ },
+ {
+  "id": "front-to-back-leg-swing",
+  "name": "Front to back leg swing",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Hamstrings",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/front-to-back-leg-swing"
+ },
+ {
+  "id": "tibialis-raise",
+  "name": "Tibialis raise",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Shins"
+  ],
+  "video": "https://fitnessfootage.com/clip/tibialis-raise"
+ },
+ {
+  "id": "bear-crawl-in-place",
+  "name": "Bear crawl in place",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Shoulders",
+   "Quads",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/bear-crawl-in-place"
+ },
+ {
+  "id": "step-jack",
+  "name": "Step jack",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Side delts",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/step-jack"
+ },
+ {
+  "id": "seated-band-shoulder-press",
+  "name": "Seated band shoulder press",
+  "group": "Shoulders",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-band-shoulder-press"
+ },
+ {
+  "id": "standing-band-external-rotation",
+  "name": "Standing band external rotation",
+  "group": "Shoulders",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Rotator cuff",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-external-rotation"
+ },
+ {
+  "id": "standing-landmine-press",
+  "name": "Standing landmine press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Upper chest",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-landmine-press"
+ },
+ {
+  "id": "seated-smith-machine-shoulder-press",
+  "name": "Seated Smith machine shoulder press",
+  "group": "Shoulders",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-smith-machine-shoulder-press"
+ },
+ {
+  "id": "rope-cable-front-raise",
+  "name": "Rope cable front raise",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/rope-cable-front-raise"
+ },
+ {
+  "id": "cable-upright-row",
+  "name": "Cable upright row",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Side delts",
+   "Traps",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-upright-row"
+ },
+ {
+  "id": "bent-over-cable-reverse-fly",
+  "name": "Bent over cable reverse fly",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Rear delts",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/bent-over-cable-reverse-fly"
+ },
+ {
+  "id": "childs-pose-to-cobra",
+  "name": "Child's pose to cobra",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Abs",
+   "Lats",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/childs-pose-to-cobra"
+ },
+ {
+  "id": "butterfly-stretch-with-forward-lean",
+  "name": "Butterfly stretch with forward lean",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Inner thighs",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/butterfly-stretch-with-forward-lean"
+ },
+ {
+  "id": "double-knee-to-chest-stretch",
+  "name": "Double knee to chest stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/double-knee-to-chest-stretch"
+ },
+ {
+  "id": "wall-supported-calf-raise-on-step",
+  "name": "Wall supported calf raise on step",
+  "group": "Legs",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/wall-supported-calf-raise-on-step"
+ },
+ {
+  "id": "standing-quad-stretch",
+  "name": "Standing quad stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-quad-stretch"
+ },
+ {
+  "id": "quadruped-thoracic-rotation",
+  "name": "Quadruped thoracic rotation",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Upper back",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/quadruped-thoracic-rotation"
+ },
+ {
+  "id": "half-kneeling-ankle-stretch",
+  "name": "Half kneeling ankle stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Calves",
+   "Shins"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-ankle-stretch"
+ },
+ {
+  "id": "dead-hang",
+  "name": "Dead hang",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Forearms",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/dead-hang"
+ },
+ {
+  "id": "seated-neck-side-stretch",
+  "name": "Seated neck side stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Neck",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-neck-side-stretch"
+ },
+ {
+  "id": "band-overhead-triceps-extension",
+  "name": "Band overhead triceps extension",
+  "group": "Arms",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-overhead-triceps-extension"
+ },
+ {
+  "id": "neutral-grip-dumbbell-bench-press",
+  "name": "Neutral grip dumbbell bench press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/neutral-grip-dumbbell-bench-press"
+ },
+ {
+  "id": "seated-dip-machine",
+  "name": "Seated dip machine",
+  "group": "Arms",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-dip-machine"
+ },
+ {
+  "id": "overhead-triceps-stretch",
+  "name": "Overhead triceps stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Lats"
+  ],
+  "video": "https://fitnessfootage.com/clip/overhead-triceps-stretch"
+ },
+ {
+  "id": "single-arm-dumbbell-snatch",
+  "name": "Single arm dumbbell snatch",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Advanced",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-dumbbell-snatch"
+ },
+ {
+  "id": "seated-barbell-calf-raise",
+  "name": "Seated barbell calf raise",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-barbell-calf-raise"
+ },
+ {
+  "id": "band-skull-crusher",
+  "name": "Band skull crusher",
+  "group": "Arms",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-skull-crusher"
+ },
+ {
+  "id": "seated-cable-chest-fly",
+  "name": "Seated cable chest fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-cable-chest-fly"
+ },
+ {
+  "id": "band-bench-press",
+  "name": "Band bench press",
+  "group": "Chest",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-bench-press"
+ },
+ {
+  "id": "kneeling-machine-leg-curl",
+  "name": "Kneeling machine leg curl",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-machine-leg-curl"
+ },
+ {
+  "id": "seated-alternating-dumbbell-shoulder-press",
+  "name": "Seated alternating dumbbell shoulder press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-alternating-dumbbell-shoulder-press"
+ },
+ {
+  "id": "single-arm-chest-supported-dumbbell-row",
+  "name": "Single arm chest supported dumbbell row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Lats",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-chest-supported-dumbbell-row"
+ },
+ {
+  "id": "side-plank-dumbbell-raise",
+  "name": "Side plank dumbbell raise",
+  "group": "Core",
+  "equipment": "Dumbbells",
+  "level": "Advanced",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Rear delts",
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/side-plank-dumbbell-raise"
+ },
+ {
+  "id": "single-arm-seated-cable-row",
+  "name": "Single arm seated cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-seated-cable-row"
+ },
+ {
+  "id": "single-leg-machine-calf-raise",
+  "name": "Single leg machine calf raise",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-machine-calf-raise"
+ },
+ {
+  "id": "plank-dumbbell-drag",
+  "name": "Plank dumbbell drag",
+  "group": "Core",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/plank-dumbbell-drag"
+ },
+ {
+  "id": "single-leg-press",
+  "name": "Single leg press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-press"
+ },
+ {
+  "id": "machine-pullover",
+  "name": "Machine pullover",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Chest",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-pullover"
+ },
+ {
+  "id": "standing-cable-twist",
+  "name": "Standing cable twist",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-twist"
+ },
+ {
+  "id": "cross-body-mountain-climber",
+  "name": "Cross body mountain climber",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Obliques",
+   "Hip flexors",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/cross-body-mountain-climber"
+ },
+ {
+  "id": "band-good-morning",
+  "name": "Band good morning",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-good-morning"
+ },
+ {
+  "id": "barbell-front-raise",
+  "name": "Barbell front raise",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-front-raise"
+ },
+ {
+  "id": "quick-feet-run",
+  "name": "Quick feet run",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Calves",
+   "Quads",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/quick-feet-run"
+ },
+ {
+  "id": "barbell-split-squat",
+  "name": "Barbell split squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-split-squat"
+ },
+ {
+  "id": "kneeling-dumbbell-wrist-curl",
+  "name": "Kneeling dumbbell wrist curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-dumbbell-wrist-curl"
+ },
+ {
+  "id": "seated-spinal-twist",
+  "name": "Seated spinal twist",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Middle back",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-spinal-twist"
+ },
+ {
+  "id": "single-arm-dumbbell-preacher-curl",
+  "name": "Single arm dumbbell preacher curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-dumbbell-preacher-curl"
+ },
+ {
+  "id": "seated-dumbbell-curl",
+  "name": "Seated dumbbell curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-dumbbell-curl"
+ },
+ {
+  "id": "dumbbell-upright-row",
+  "name": "Dumbbell upright row",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Side delts",
+   "Traps",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-upright-row"
+ },
+ {
+  "id": "seated-battle-ropes",
+  "name": "Seated battle ropes",
+  "group": "Cardio",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Shoulders",
+   "Forearms",
+   "Abs",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-battle-ropes"
+ },
+ {
+  "id": "barbell-glute-bridge",
+  "name": "Barbell glute bridge",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-glute-bridge"
+ },
+ {
+  "id": "single-leg-extension",
+  "name": "Single leg extension",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-extension"
+ },
+ {
+  "id": "seated-single-arm-dumbbell-triceps-extension",
+  "name": "Seated single arm dumbbell triceps extension",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-single-arm-dumbbell-triceps-extension"
+ },
+ {
+  "id": "rope-cable-preacher-curl",
+  "name": "Rope cable preacher curl",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/rope-cable-preacher-curl"
+ },
+ {
+  "id": "weighted-dip",
+  "name": "Weighted dip",
+  "group": "Arms",
+  "equipment": "Accessories",
+  "level": "Advanced",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/weighted-dip"
+ },
+ {
+  "id": "seated-quad-stretch",
+  "name": "Seated quad stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-quad-stretch"
+ },
+ {
+  "id": "kneeling-band-crunch",
+  "name": "Kneeling band crunch",
+  "group": "Core",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-band-crunch"
+ },
+ {
+  "id": "seated-band-hip-abduction",
+  "name": "Seated band hip abduction",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-band-hip-abduction"
+ },
+ {
+  "id": "cable-dead-bug",
+  "name": "Cable dead bug",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors",
+   "Lats"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-dead-bug"
+ },
+ {
+  "id": "box-drop-landing",
+  "name": "Box drop landing",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/box-drop-landing"
+ },
+ {
+  "id": "cable-shrug",
+  "name": "Cable shrug",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Traps",
+   "Upper back",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-shrug"
+ },
+ {
+  "id": "band-front-raise",
+  "name": "Band front raise",
+  "group": "Shoulders",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-front-raise"
+ },
+ {
+  "id": "copenhagen-plank",
+  "name": "Copenhagen plank",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Inner thighs",
+   "Obliques",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/copenhagen-plank"
+ },
+ {
+  "id": "squat-to-knee-raise",
+  "name": "Squat to knee raise",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hip flexors",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/squat-to-knee-raise"
+ },
+ {
+  "id": "dumbbell-front-squat",
+  "name": "Dumbbell front squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-front-squat"
+ },
+ {
+  "id": "stability-ball-back-extension",
+  "name": "Stability ball back extension",
+  "group": "Back",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/stability-ball-back-extension"
+ },
+ {
+  "id": "side-lying-dumbbell-external-rotation",
+  "name": "Side lying dumbbell external rotation",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Rotator cuff",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/side-lying-dumbbell-external-rotation"
+ },
+ {
+  "id": "clean-pull",
+  "name": "Clean pull",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/clean-pull"
+ },
+ {
+  "id": "barbell-spider-curl",
+  "name": "Barbell spider curl",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-spider-curl"
+ },
+ {
+  "id": "seated-cat-cow",
+  "name": "Seated cat cow",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Upper back",
+   "Lower back",
+   "Chest"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-cat-cow"
+ },
+ {
+  "id": "kneeling-adductor-rock-back",
+  "name": "Kneeling adductor rock back",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Inner thighs",
+   "Lats",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-adductor-rock-back"
+ },
+ {
+  "id": "seated-single-arm-band-row-with-twist",
+  "name": "Seated single arm band row with twist",
+  "group": "Back",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Obliques",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-single-arm-band-row-with-twist"
+ },
+ {
+  "id": "single-arm-machine-row",
+  "name": "Single arm machine row",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-machine-row"
+ },
+ {
+  "id": "high-plank-hand-walkout",
+  "name": "High plank hand walkout",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Shoulders",
+   "Lats"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-plank-hand-walkout"
+ },
+ {
+  "id": "incline-dumbbell-y-raise",
+  "name": "Incline dumbbell Y raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Rear delts",
+   "Traps",
+   "Upper back",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-dumbbell-y-raise"
+ },
+ {
+  "id": "single-arm-landmine-row",
+  "name": "Single arm landmine row",
+  "group": "Back",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-landmine-row"
+ },
+ {
+  "id": "jump-lunge",
+  "name": "Jump lunge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/jump-lunge"
+ },
+ {
+  "id": "bayesian-cable-curl",
+  "name": "Bayesian cable curl",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/bayesian-cable-curl"
+ },
+ {
+  "id": "clap-push-up",
+  "name": "Clap push up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/clap-push-up"
+ },
+ {
+  "id": "smith-machine-romanian-deadlift",
+  "name": "Smith machine Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/smith-machine-romanian-deadlift"
+ },
+ {
+  "id": "standing-barbell-overhead-triceps-extension",
+  "name": "Standing barbell overhead triceps extension",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-barbell-overhead-triceps-extension"
+ },
+ {
+  "id": "seated-alternating-chest-stretch",
+  "name": "Seated alternating chest stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Front delts",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-alternating-chest-stretch"
+ },
+ {
+  "id": "standing-band-leg-curl",
+  "name": "Standing band leg curl",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-leg-curl"
+ },
+ {
+  "id": "single-leg-wall-hamstring-stretch",
+  "name": "Single leg wall hamstring stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-wall-hamstring-stretch"
+ },
+ {
+  "id": "cable-forearm-pronation",
+  "name": "Cable forearm pronation",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-forearm-pronation"
+ },
+ {
+  "id": "standing-rope-rear-delt-row",
+  "name": "Standing rope rear delt row",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-rope-rear-delt-row"
+ },
+ {
+  "id": "wide-grip-machine-lat-pulldown",
+  "name": "Wide grip machine lat pulldown",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/wide-grip-machine-lat-pulldown"
+ },
+ {
+  "id": "depth-jump",
+  "name": "Depth jump",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/depth-jump"
+ },
+ {
+  "id": "towel-hamstring-slide",
+  "name": "Towel hamstring slide",
+  "group": "Legs",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/towel-hamstring-slide"
+ },
+ {
+  "id": "cable-reverse-crunch",
+  "name": "Cable reverse crunch",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-reverse-crunch"
+ },
+ {
+  "id": "barbell-split-jerk",
+  "name": "Barbell split jerk",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Shoulders",
+   "Triceps",
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-split-jerk"
+ },
+ {
+  "id": "single-leg-lying-leg-curl",
+  "name": "Single leg lying leg curl",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-lying-leg-curl"
+ },
+ {
+  "id": "single-arm-dumbbell-bench-press",
+  "name": "Single arm dumbbell bench press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-dumbbell-bench-press"
+ },
+ {
+  "id": "side-lunge-stretch",
+  "name": "Side lunge stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Inner thighs",
+   "Glutes",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/side-lunge-stretch"
+ },
+ {
+  "id": "forearm-plank-jack",
+  "name": "Forearm plank jack",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Shoulders",
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/forearm-plank-jack"
+ },
+ {
+  "id": "seated-cable-chest-press",
+  "name": "Seated cable chest press",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-cable-chest-press"
+ },
+ {
+  "id": "lateral-step-down",
+  "name": "Lateral step down",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Outer hips"
+  ],
+  "video": "https://fitnessfootage.com/clip/lateral-step-down"
+ },
+ {
+  "id": "standing-band-hip-adduction",
+  "name": "Standing band hip adduction",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-hip-adduction"
+ },
+ {
+  "id": "standing-band-twist",
+  "name": "Standing band twist",
+  "group": "Core",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-twist"
+ },
+ {
+  "id": "seated-rope-face-pull",
+  "name": "Seated rope face pull",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back",
+   "Rotator cuff"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-rope-face-pull"
+ },
+ {
+  "id": "kneeling-barbell-reverse-wrist-curl",
+  "name": "Kneeling barbell reverse wrist curl",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-barbell-reverse-wrist-curl"
+ },
+ {
+  "id": "lying-hip-internal-rotation",
+  "name": "Lying hip internal rotation",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/lying-hip-internal-rotation"
+ },
+ {
+  "id": "barbell-thruster",
+  "name": "Barbell thruster",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Shoulders",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-thruster"
+ },
+ {
+  "id": "forward-lunge",
+  "name": "Forward lunge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/forward-lunge"
+ },
+ {
+  "id": "barbell-pullover",
+  "name": "Barbell pullover",
+  "group": "Back",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Chest",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-pullover"
+ },
+ {
+  "id": "banded-push-up",
+  "name": "Banded push up",
+  "group": "Chest",
+  "equipment": "Band",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/banded-push-up"
+ },
+ {
+  "id": "rainbow-leg-raise",
+  "name": "Rainbow leg raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/rainbow-leg-raise"
+ },
+ {
+  "id": "standing-knee-raise-with-side-reach",
+  "name": "Standing knee raise with side reach",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Abs",
+   "Side delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-knee-raise-with-side-reach"
+ },
+ {
+  "id": "stability-ball-crunch",
+  "name": "Stability ball crunch",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/stability-ball-crunch"
+ },
+ {
+  "id": "seated-arm-bike",
+  "name": "Seated arm bike",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Shoulders",
+   "Biceps",
+   "Triceps",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-arm-bike"
+ },
+ {
+  "id": "single-arm-dumbbell-rear-delt-row",
+  "name": "Single arm dumbbell rear delt row",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Rear delts",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-dumbbell-rear-delt-row"
+ },
+ {
+  "id": "hands-on-hips-good-morning",
+  "name": "Hands on hips good morning",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/hands-on-hips-good-morning"
+ },
+ {
+  "id": "single-arm-cable-step-up",
+  "name": "Single arm cable step up",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-cable-step-up"
+ },
+ {
+  "id": "single-leg-hop",
+  "name": "Single leg hop",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Calves",
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-hop"
+ },
+ {
+  "id": "half-kneeling-single-arm-cable-row",
+  "name": "Half kneeling single arm cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-single-arm-cable-row"
+ },
+ {
+  "id": "band-concentration-curl",
+  "name": "Band concentration curl",
+  "group": "Arms",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-concentration-curl"
+ },
+ {
+  "id": "scapular-pull-up",
+  "name": "Scapular pull up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Upper back",
+   "Traps",
+   "Lats"
+  ],
+  "video": "https://fitnessfootage.com/clip/scapular-pull-up"
+ },
+ {
+  "id": "single-arm-bent-over-cable-reverse-fly",
+  "name": "Single arm bent over cable reverse fly",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Rear delts",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-bent-over-cable-reverse-fly"
+ },
+ {
+  "id": "sphinx-pose-with-rotation",
+  "name": "Sphinx pose with rotation",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Middle back",
+   "Upper back",
+   "Obliques",
+   "Chest"
+  ],
+  "video": "https://fitnessfootage.com/clip/sphinx-pose-with-rotation"
+ },
+ {
+  "id": "standing-cable-wrist-curl",
+  "name": "Standing cable wrist curl",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-wrist-curl"
+ },
+ {
+  "id": "hollow-rock",
+  "name": "Hollow rock",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/hollow-rock"
+ },
+ {
+  "id": "dumbbell-curl-to-hammer-grip",
+  "name": "Dumbbell curl to hammer grip",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-curl-to-hammer-grip"
+ },
+ {
+  "id": "band-triceps-kickback",
+  "name": "Band triceps kickback",
+  "group": "Arms",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-triceps-kickback"
+ },
+ {
+  "id": "half-kneeling-landmine-press",
+  "name": "Half kneeling landmine press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "level": "Beginner",
+  "muscles": [
+   "Front delts",
+   "Upper chest",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-landmine-press"
+ },
+ {
+  "id": "standing-cable-hip-flexion",
+  "name": "Standing cable hip flexion",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-hip-flexion"
+ },
+ {
+  "id": "seated-barbell-good-morning",
+  "name": "Seated barbell good morning",
+  "group": "Back",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Lower back",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-barbell-good-morning"
+ },
+ {
+  "id": "standing-wall-biceps-stretch",
+  "name": "Standing wall biceps stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Chest",
+   "Front delts",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-wall-biceps-stretch"
+ },
+ {
+  "id": "backward-treadmill-walk",
+  "name": "Backward treadmill walk",
+  "group": "Cardio",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Calves",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/backward-treadmill-walk"
+ },
+ {
+  "id": "standing-side-bend-stretch",
+  "name": "Standing side bend stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Lats"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-side-bend-stretch"
+ },
+ {
+  "id": "standing-band-internal-rotation",
+  "name": "Standing band internal rotation",
+  "group": "Shoulders",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Rotator cuff",
+   "Chest"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-internal-rotation"
+ },
+ {
+  "id": "calf-raise-hold",
+  "name": "Calf raise hold",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/calf-raise-hold"
+ },
+ {
+  "id": "bent-knee-windshield-wiper",
+  "name": "Bent knee windshield wiper",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/bent-knee-windshield-wiper"
+ },
+ {
+  "id": "banded-glute-bridge",
+  "name": "Banded glute bridge",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Outer hips"
+  ],
+  "video": "https://fitnessfootage.com/clip/banded-glute-bridge"
+ },
+ {
+  "id": "dumbbell-burpee",
+  "name": "Dumbbell burpee",
+  "group": "Cardio",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Shoulders",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-burpee"
+ },
+ {
+  "id": "dumbbell-deadlift",
+  "name": "Dumbbell deadlift",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-deadlift"
+ },
+ {
+  "id": "suspension-chest-press",
+  "name": "Suspension chest press",
+  "group": "Chest",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/suspension-chest-press"
+ },
+ {
+  "id": "single-arm-plate-loaded-chest-press",
+  "name": "Single arm plate loaded chest press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-plate-loaded-chest-press"
+ },
+ {
+  "id": "band-split-squat",
+  "name": "Band split squat",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-split-squat"
+ },
+ {
+  "id": "oblique-v-up",
+  "name": "Oblique V up",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Obliques",
+   "Abs",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/oblique-v-up"
+ },
+ {
+  "id": "band-shrug",
+  "name": "Band shrug",
+  "group": "Back",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-shrug"
+ },
+ {
+  "id": "dumbbell-glute-bridge",
+  "name": "Dumbbell glute bridge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-glute-bridge"
+ },
+ {
+  "id": "cable-bench-press",
+  "name": "Cable bench press",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-bench-press"
+ },
+ {
+  "id": "push-up-hold",
+  "name": "Push up hold",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/push-up-hold"
+ },
+ {
+  "id": "cable-calf-raise",
+  "name": "Cable calf raise",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-calf-raise"
+ },
+ {
+  "id": "low-lunge-to-hamstring-stretch",
+  "name": "Low lunge to hamstring stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Hamstrings",
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/low-lunge-to-hamstring-stretch"
+ },
+ {
+  "id": "standing-band-hip-extension",
+  "name": "Standing band hip extension",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-band-hip-extension"
+ },
+ {
+  "id": "standing-ankle-circles",
+  "name": "Standing ankle circles",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Calves",
+   "Shins"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-ankle-circles"
+ },
+ {
+  "id": "suspension-triceps-extension",
+  "name": "Suspension triceps extension",
+  "group": "Arms",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/suspension-triceps-extension"
+ },
+ {
+  "id": "single-arm-kettlebell-swing",
+  "name": "Single arm kettlebell swing",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Lower back",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-kettlebell-swing"
+ },
+ {
+  "id": "seated-machine-back-extension",
+  "name": "Seated machine back extension",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-machine-back-extension"
+ },
+ {
+  "id": "dumbbell-leg-extension",
+  "name": "Dumbbell leg extension",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-leg-extension"
+ },
+ {
+  "id": "incline-cable-curl",
+  "name": "Incline cable curl",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-cable-curl"
+ },
+ {
+  "id": "plank-triceps-extension",
+  "name": "Plank triceps extension",
+  "group": "Arms",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps",
+   "Abs",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/plank-triceps-extension"
+ },
+ {
+  "id": "star-jump",
+  "name": "Star jump",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/star-jump"
+ },
+ {
+  "id": "box-jump-to-single-leg-landing",
+  "name": "Box jump to single leg landing",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/box-jump-to-single-leg-landing"
+ },
+ {
+  "id": "forearm-plank-scapular-push-up",
+  "name": "Forearm plank scapular push up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Upper back",
+   "Shoulders",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/forearm-plank-scapular-push-up"
+ },
+ {
+  "id": "single-arm-cable-chest-press",
+  "name": "Single arm cable chest press",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-cable-chest-press"
+ },
+ {
+  "id": "battle-rope-slam",
+  "name": "Battle rope slam",
+  "group": "Cardio",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Shoulders",
+   "Lats",
+   "Abs",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/battle-rope-slam"
+ },
+ {
+  "id": "machine-glute-kickback",
+  "name": "Machine glute kickback",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/machine-glute-kickback"
+ },
+ {
+  "id": "seated-dumbbell-hammer-curl",
+  "name": "Seated dumbbell hammer curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-dumbbell-hammer-curl"
+ },
+ {
+  "id": "dumbbell-sumo-deadlift",
+  "name": "Dumbbell sumo deadlift",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Inner thighs",
+   "Quads",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-sumo-deadlift"
+ },
+ {
+  "id": "seated-straight-leg-raise",
+  "name": "Seated straight leg raise",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Quads",
+   "Shins"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-straight-leg-raise"
+ },
+ {
+  "id": "arm-circles",
+  "name": "Arm circles",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Shoulders",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/arm-circles"
+ },
+ {
+  "id": "single-leg-glute-bridge",
+  "name": "Single leg glute bridge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-glute-bridge"
+ },
+ {
+  "id": "feet-on-wall-mountain-climber",
+  "name": "Feet on wall mountain climber",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Hip flexors",
+   "Shoulders",
+   "Chest"
+  ],
+  "video": "https://fitnessfootage.com/clip/feet-on-wall-mountain-climber"
+ },
+ {
+  "id": "landmine-romanian-deadlift",
+  "name": "Landmine Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Intermediate",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/landmine-romanian-deadlift"
+ },
+ {
+  "id": "seated-cable-crunch",
+  "name": "Seated cable crunch",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-cable-crunch"
+ },
+ {
+  "id": "cable-drag-curl",
+  "name": "Cable drag curl",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-drag-curl"
+ },
+ {
+  "id": "suspension-curl",
+  "name": "Suspension curl",
+  "group": "Arms",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/suspension-curl"
+ },
+ {
+  "id": "dumbbell-finger-curl",
+  "name": "Dumbbell finger curl",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-finger-curl"
+ },
+ {
+  "id": "incline-rope-triceps-extension",
+  "name": "Incline rope triceps extension",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/incline-rope-triceps-extension"
+ },
+ {
+  "id": "standing-cable-leg-curl",
+  "name": "Standing cable leg curl",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-cable-leg-curl"
+ },
+ {
+  "id": "half-kneeling-kettlebell-press",
+  "name": "Half kneeling kettlebell press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "level": "Intermediate",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-kettlebell-press"
+ },
+ {
+  "id": "squatting-band-curl",
+  "name": "Squatting band curl",
+  "group": "Arms",
+  "equipment": "Band",
+  "level": "Intermediate",
+  "muscles": [
+   "Biceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/squatting-band-curl"
+ },
+ {
+  "id": "jm-press",
+  "name": "JM press",
+  "group": "Arms",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/jm-press"
+ },
+ {
+  "id": "deep-squat-rotation",
+  "name": "Deep squat rotation",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Inner thighs",
+   "Glutes",
+   "Middle back",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/deep-squat-rotation"
+ },
+ {
+  "id": "double-kettlebell-clean-and-press",
+  "name": "Double kettlebell clean and press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "level": "Advanced",
+  "muscles": [
+   "Shoulders",
+   "Glutes",
+   "Hamstrings",
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/double-kettlebell-clean-and-press"
+ },
+ {
+  "id": "single-arm-machine-lat-pulldown",
+  "name": "Single arm machine lat pulldown",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-machine-lat-pulldown"
+ },
+ {
+  "id": "seated-heel-slide",
+  "name": "Seated heel slide",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-heel-slide"
+ },
+ {
+  "id": "seated-overhead-reach-on-chair",
+  "name": "Seated overhead reach on chair",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Shoulders",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-overhead-reach-on-chair"
+ },
+ {
+  "id": "stability-ball-body-saw",
+  "name": "Stability ball body saw",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Shoulders",
+   "Lats"
+  ],
+  "video": "https://fitnessfootage.com/clip/stability-ball-body-saw"
+ },
+ {
+  "id": "cable-internal-rotation",
+  "name": "Cable internal rotation",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Rotator cuff"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-internal-rotation"
+ },
+ {
+  "id": "kneeling-wrist-stretch",
+  "name": "Kneeling wrist stretch",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-wrist-stretch"
+ },
+ {
+  "id": "single-leg-barbell-hip-thrust",
+  "name": "Single leg barbell hip thrust",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-barbell-hip-thrust"
+ },
+ {
+  "id": "reverse-plank",
+  "name": "Reverse plank",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Lower back",
+   "Glutes",
+   "Hamstrings",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/reverse-plank"
+ },
+ {
+  "id": "side-to-side-leg-swing",
+  "name": "Side to side leg swing",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Outer hips",
+   "Inner thighs",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/side-to-side-leg-swing"
+ },
+ {
+  "id": "glute-bridge-dumbbell-chest-press",
+  "name": "Glute bridge dumbbell chest press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Glutes",
+   "Triceps",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/glute-bridge-dumbbell-chest-press"
+ },
+ {
+  "id": "marching-front-kick",
+  "name": "Marching front kick",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Quads",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/marching-front-kick"
+ },
+ {
+  "id": "plank-jump-in",
+  "name": "Plank jump in",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Hip flexors",
+   "Quads",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/plank-jump-in"
+ },
+ {
+  "id": "dumbbell-tate-press",
+  "name": "Dumbbell Tate press",
+  "group": "Arms",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps",
+   "Chest"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-tate-press"
+ },
+ {
+  "id": "band-calf-raise",
+  "name": "Band calf raise",
+  "group": "Legs",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/band-calf-raise"
+ },
+ {
+  "id": "standing-hip-circles",
+  "name": "Standing hip circles",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Glutes",
+   "Outer hips"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-hip-circles"
+ },
+ {
+  "id": "single-leg-seated-leg-curl",
+  "name": "Single leg seated leg curl",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-seated-leg-curl"
+ },
+ {
+  "id": "bear-plank-knee-lift",
+  "name": "Bear plank knee lift",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Abs",
+   "Shoulders",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/bear-plank-knee-lift"
+ },
+ {
+  "id": "half-kneeling-kettlebell-overhead-pass",
+  "name": "Half kneeling kettlebell overhead pass",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "level": "Intermediate",
+  "muscles": [
+   "Shoulders",
+   "Triceps",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-kettlebell-overhead-pass"
+ },
+ {
+  "id": "hip-hinge-with-stick",
+  "name": "Hip hinge with stick",
+  "group": "Legs",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/hip-hinge-with-stick"
+ },
+ {
+  "id": "barbell-overhead-squat",
+  "name": "Barbell overhead squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Shoulders",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-overhead-squat"
+ },
+ {
+  "id": "forward-and-backward-hop",
+  "name": "Forward and backward hop",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Calves",
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/forward-and-backward-hop"
+ },
+ {
+  "id": "reverse-nordic-curl",
+  "name": "Reverse Nordic curl",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/reverse-nordic-curl"
+ },
+ {
+  "id": "suspension-chest-fly",
+  "name": "Suspension chest fly",
+  "group": "Chest",
+  "equipment": "Accessories",
+  "level": "Advanced",
+  "muscles": [
+   "Chest",
+   "Front delts",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/suspension-chest-fly"
+ },
+ {
+  "id": "standing-foot-roll-with-ball",
+  "name": "Standing foot roll with ball",
+  "group": "Mobility",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Calves"
+  ],
+  "video": "https://fitnessfootage.com/clip/standing-foot-roll-with-ball"
+ },
+ {
+  "id": "kneeling-cable-external-rotation",
+  "name": "Kneeling cable external rotation",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Rotator cuff",
+   "Rear delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-cable-external-rotation"
+ },
+ {
+  "id": "medicine-ball-squat-slam",
+  "name": "Medicine ball squat slam",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Lats",
+   "Shoulders",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/medicine-ball-squat-slam"
+ },
+ {
+  "id": "kneeling-side-plank-hip-raise",
+  "name": "Kneeling side plank hip raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques",
+   "Outer hips",
+   "Abs"
+  ],
+  "video": "https://fitnessfootage.com/clip/kneeling-side-plank-hip-raise"
+ },
+ {
+  "id": "single-arm-cable-fly",
+  "name": "Single arm cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-cable-fly"
+ },
+ {
+  "id": "seated-band-shoulder-stretch-behind-back",
+  "name": "Seated band shoulder stretch behind back",
+  "group": "Mobility",
+  "equipment": "Band",
+  "level": "Intermediate",
+  "muscles": [
+   "Shoulders",
+   "Triceps",
+   "Rotator cuff"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-band-shoulder-stretch-behind-back"
+ },
+ {
+  "id": "forearm-wall-slide",
+  "name": "Forearm wall slide",
+  "group": "Shoulders",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Shoulders",
+   "Upper back",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/forearm-wall-slide"
+ },
+ {
+  "id": "snatch-grip-pull",
+  "name": "Snatch grip pull",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Glutes",
+   "Hamstrings",
+   "Quads",
+   "Traps"
+  ],
+  "video": "https://fitnessfootage.com/clip/snatch-grip-pull"
+ },
+ {
+  "id": "bent-knee-bench-dip",
+  "name": "Bent knee bench dip",
+  "group": "Arms",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Triceps",
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/bent-knee-bench-dip"
+ },
+ {
+  "id": "suspension-pike",
+  "name": "Suspension pike",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Advanced",
+  "muscles": [
+   "Abs",
+   "Shoulders",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/suspension-pike"
+ },
+ {
+  "id": "barbell-lateral-lunge",
+  "name": "Barbell lateral lunge",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "level": "Advanced",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/barbell-lateral-lunge"
+ },
+ {
+  "id": "knee-drive-jump-with-bench-tap",
+  "name": "Knee drive jump with bench tap",
+  "group": "Cardio",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Calves",
+   "Hip flexors"
+  ],
+  "video": "https://fitnessfootage.com/clip/knee-drive-jump-with-bench-tap"
+ },
+ {
+  "id": "half-kneeling-single-arm-band-pulldown",
+  "name": "Half kneeling single arm band pulldown",
+  "group": "Back",
+  "equipment": "Band",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-single-arm-band-pulldown"
+ },
+ {
+  "id": "stability-ball-wall-squat",
+  "name": "Stability ball wall squat",
+  "group": "Legs",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/stability-ball-wall-squat"
+ },
+ {
+  "id": "happy-baby-pose",
+  "name": "Happy baby pose",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Inner thighs",
+   "Glutes",
+   "Lower back"
+  ],
+  "video": "https://fitnessfootage.com/clip/happy-baby-pose"
+ },
+ {
+  "id": "smith-machine-reverse-lunge",
+  "name": "Smith machine reverse lunge",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/smith-machine-reverse-lunge"
+ },
+ {
+  "id": "half-kneeling-bottoms-up-kettlebell-press",
+  "name": "Half kneeling bottoms up kettlebell press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "level": "Advanced",
+  "muscles": [
+   "Front delts",
+   "Side delts",
+   "Triceps",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/half-kneeling-bottoms-up-kettlebell-press"
+ },
+ {
+  "id": "side-lying-double-leg-raise",
+  "name": "Side lying double leg raise",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Intermediate",
+  "muscles": [
+   "Obliques",
+   "Outer hips",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/side-lying-double-leg-raise"
+ },
+ {
+  "id": "seated-chin-tuck",
+  "name": "Seated chin tuck",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Neck"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-chin-tuck"
+ },
+ {
+  "id": "high-side-plank-leg-lift",
+  "name": "High side plank leg lift",
+  "group": "Core",
+  "equipment": "Bodyweight",
+  "level": "Advanced",
+  "muscles": [
+   "Obliques",
+   "Outer hips",
+   "Abs",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-side-plank-leg-lift"
+ },
+ {
+  "id": "kettlebell-suitcase-deadlift",
+  "name": "Kettlebell suitcase deadlift",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "level": "Beginner",
+  "muscles": [
+   "Glutes",
+   "Quads",
+   "Hamstrings",
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/kettlebell-suitcase-deadlift"
+ },
+ {
+  "id": "cable-squat",
+  "name": "Cable squat",
+  "group": "Legs",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-squat"
+ },
+ {
+  "id": "wrist-roller",
+  "name": "Wrist roller",
+  "group": "Arms",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Forearms",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/wrist-roller"
+ },
+ {
+  "id": "high-lunge-with-overhead-reach",
+  "name": "High lunge with overhead reach",
+  "group": "Mobility",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Hip flexors",
+   "Quads",
+   "Glutes",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/high-lunge-with-overhead-reach"
+ },
+ {
+  "id": "seated-alternating-knee-extension",
+  "name": "Seated alternating knee extension",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/seated-alternating-knee-extension"
+ },
+ {
+  "id": "smith-machine-shrug",
+  "name": "Smith machine shrug",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Traps",
+   "Upper back",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/smith-machine-shrug"
+ },
+ {
+  "id": "jump-rope",
+  "name": "Jump rope",
+  "group": "Cardio",
+  "equipment": "Accessories",
+  "level": "Beginner",
+  "muscles": [
+   "Calves",
+   "Shoulders",
+   "Forearms"
+  ],
+  "video": "https://fitnessfootage.com/clip/jump-rope"
+ },
+ {
+  "id": "plate-pinch-squat",
+  "name": "Plate pinch squat",
+  "group": "Arms",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Forearms",
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/plate-pinch-squat"
+ },
+ {
+  "id": "single-arm-kettlebell-floor-press",
+  "name": "Single arm kettlebell floor press",
+  "group": "Chest",
+  "equipment": "Kettlebell",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Triceps",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-kettlebell-floor-press"
+ },
+ {
+  "id": "single-leg-dumbbell-calf-raise",
+  "name": "Single leg dumbbell calf raise",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Intermediate",
+  "muscles": [
+   "Calves",
+   "Quads"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-leg-dumbbell-calf-raise"
+ },
+ {
+  "id": "low-hurdle-jumps",
+  "name": "Low hurdle jumps",
+  "group": "Legs",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Calves",
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/low-hurdle-jumps"
+ },
+ {
+  "id": "medicine-ball-slam",
+  "name": "Medicine ball slam",
+  "group": "Core",
+  "equipment": "Accessories",
+  "level": "Intermediate",
+  "muscles": [
+   "Abs",
+   "Lats",
+   "Shoulders"
+  ],
+  "video": "https://fitnessfootage.com/clip/medicine-ball-slam"
+ },
+ {
+  "id": "weighted-chin-up",
+  "name": "Weighted chin up",
+  "group": "Back",
+  "equipment": "Accessories",
+  "level": "Advanced",
+  "muscles": [
+   "Lats",
+   "Biceps",
+   "Upper back"
+  ],
+  "video": "https://fitnessfootage.com/clip/weighted-chin-up"
+ },
+ {
+  "id": "pendulum-squat",
+  "name": "Pendulum squat",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Quads",
+   "Glutes"
+  ],
+  "video": "https://fitnessfootage.com/clip/pendulum-squat"
+ },
+ {
+  "id": "cable-side-bend",
+  "name": "Cable side bend",
+  "group": "Core",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Obliques"
+  ],
+  "video": "https://fitnessfootage.com/clip/cable-side-bend"
+ },
+ {
+  "id": "kroc-row",
+  "name": "Kroc row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "level": "Advanced",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/kroc-row"
+ },
+ {
+  "id": "wide-elbow-cable-pushdown",
+  "name": "Wide elbow cable pushdown",
+  "group": "Arms",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Triceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/wide-elbow-cable-pushdown"
+ },
+ {
+  "id": "45-degree-leg-press",
+  "name": "45 degree leg press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/45-degree-leg-press"
+ },
+ {
+  "id": "assisted-bulgarian-split-squat",
+  "name": "Assisted Bulgarian split squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Hamstrings"
+  ],
+  "video": "https://fitnessfootage.com/clip/assisted-bulgarian-split-squat"
+ },
+ {
+  "id": "wide-neutral-grip-lat-pulldown",
+  "name": "Wide neutral grip lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Upper back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/wide-neutral-grip-lat-pulldown"
+ },
+ {
+  "id": "close-overhand-lat-pulldown",
+  "name": "Close overhand lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "level": "Beginner",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/close-overhand-lat-pulldown"
+ },
+ {
+  "id": "chest-supported-cable-fly",
+  "name": "Chest supported cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "level": "Intermediate",
+  "muscles": [
+   "Chest",
+   "Front delts"
+  ],
+  "video": "https://fitnessfootage.com/clip/chest-supported-cable-fly"
+ },
+ {
+  "id": "single-arm-plate-loaded-row",
+  "name": "Single arm plate loaded row",
+  "group": "Back",
+  "equipment": "Machine",
+  "level": "Intermediate",
+  "muscles": [
+   "Lats",
+   "Middle back",
+   "Rear delts",
+   "Biceps"
+  ],
+  "video": "https://fitnessfootage.com/clip/single-arm-plate-loaded-row"
+ },
+ {
+  "id": "dumbbell-side-lunge",
+  "name": "Dumbbell side lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "muscles": [
+   "Quads",
+   "Glutes",
+   "Inner thighs"
+  ],
+  "video": "https://fitnessfootage.com/clip/dumbbell-side-lunge"
+ }
+]
